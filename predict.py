@@ -1,5 +1,4 @@
-Predict
- · PY
+
 """
 AgriNav prediction — uses the two models trained by train_model.py.
 Reuses train_model.py's NASA POWER fetch code, district list, and feature
